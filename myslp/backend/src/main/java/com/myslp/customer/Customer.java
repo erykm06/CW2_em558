@@ -3,7 +3,6 @@ package com.myslp.customer;
 import com.myslp.auth.Account;
 import com.myslp.auth.Role;
 import jakarta.persistence.*;
-
 import java.math.BigDecimal;
 
 @Entity
